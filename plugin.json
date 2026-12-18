@@ -1,0 +1,17 @@
+{
+  "name": "str-freelance-rate-calculator-proposals",
+  "displayName": "Setting Profitable Freelance Rates, Retainers, and Scope Protection (Tính đơn giá Freelance có lãi, gói Retainer và điều khoản bảo vệ phạm vi)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-freelance-rate-calculator-proposals",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Setting Profitable Freelance Rates, Retainers, and Scope Protection | Tính đơn giá Freelance có lãi, gói Retainer và điều khoản bảo vệ phạm vi - Tính toán mức phí theo giờ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-freelance-rate-calculator-proposals (Tính đơn giá Freelance có lãi, gói Retainer và điều khoản bảo vệ phạm vi) to my current task",
+    "Validate inputs and checklist for str-freelance-rate-calculator-proposals"
+  ]
+}
